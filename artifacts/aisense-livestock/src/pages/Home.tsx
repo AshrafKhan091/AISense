@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Features from "@/components/Features";
 import IoTBackbone from "@/components/IoTBackbone";
 import HealthIntelligence from "@/components/HealthIntelligence";
+import PatentedTechnology from "@/components/PatentedTechnology";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
@@ -14,6 +15,7 @@ export default function Home() {
       <Features />
       <IoTBackbone />
       <HealthIntelligence />
+      <PatentedTechnology />
       <CTA />
       <Footer />
     </div>
