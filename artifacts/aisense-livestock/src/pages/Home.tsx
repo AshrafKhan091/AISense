@@ -1,0 +1,21 @@
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import Features from "@/components/Features";
+import IoTBackbone from "@/components/IoTBackbone";
+import HealthIntelligence from "@/components/HealthIntelligence";
+import CTA from "@/components/CTA";
+import Footer from "@/components/Footer";
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <Hero />
+      <Features />
+      <IoTBackbone />
+      <HealthIntelligence />
+      <CTA />
+      <Footer />
+    </div>
+  );
+}

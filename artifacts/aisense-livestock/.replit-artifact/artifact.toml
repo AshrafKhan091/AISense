@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "AISense LiveStock Health Monitoring"
+version = "1.0.0"
+id = "artifacts/aisense-livestock"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 24159
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/aisense-livestock run dev"
+
+[services.env]
+PORT = "24159"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/aisense-livestock", "run", "build"]
+publicDir = "artifacts/aisense-livestock/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
