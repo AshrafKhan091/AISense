@@ -14,8 +14,7 @@ export default function Footer() {
         <div className="grid lg:grid-cols-5 gap-10 mb-12">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
-              <img src="/AISense_Logo_Only.png" alt="AISense" className="h-10 w-auto" />
-              <img src="/AISense_Logo.jpeg" alt="AISense Technology" className="h-8 w-auto" />
+              <img src="/AISense_Logo.jpeg" alt="AISense Technology" className="h-10 w-auto" />
             </div>
             <p className="text-blue-100/55 text-sm leading-relaxed mb-6 max-w-xs">
               AISense Technology delivers next-generation livestock health monitoring powered by AI and IoT, helping farmers protect and optimize their herds.
