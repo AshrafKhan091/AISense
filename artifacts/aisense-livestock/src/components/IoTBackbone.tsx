@@ -32,7 +32,7 @@ const architectureNodes = [
 
 export default function IoTBackbone() {
   return (
-    <section id="iot-stack" className="py-24 bg-[#0d1f35] text-white relative overflow-hidden">
+    <section id="ai-systems-platform" className="py-24 bg-[#0d1f35] text-white relative overflow-hidden">
       <div className="absolute inset-0 opacity-5">
         <div
           className="absolute inset-0"
@@ -50,12 +50,12 @@ export default function IoTBackbone() {
           <div>
             <div className="inline-flex items-center gap-2 bg-[#1a6fb5]/20 border border-[#1a6fb5]/40 rounded-full px-4 py-1.5 mb-6">
               <Server size={14} className="text-[#4ab9f7]" />
-              <span className="text-[#4ab9f7] text-sm font-semibold">Cloud-Native IoT Backbone</span>
+              <span className="text-[#4ab9f7] text-sm font-semibold">AI Systems Platform</span>
             </div>
             <h2 className="text-4xl sm:text-5xl font-extrabold mb-6 leading-tight">
               Enterprise-Grade
               <br />
-              <span className="text-[#4ab240]">IoT Infrastructure</span>
+              <span className="text-[#4ab240]">AI Systems Platform</span>
             </h2>
             <p className="text-blue-100/70 text-lg mb-10 leading-relaxed">
               A robust three-tier architecture that processes, secures, and stores every health data point — from the field to your dashboard.
