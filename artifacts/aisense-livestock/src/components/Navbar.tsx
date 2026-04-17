@@ -4,7 +4,7 @@ import { Menu, X } from "lucide-react";
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const navItems = ["Overview", "Intelligence", "IoT Stack", "Analytics", "Patented Technology", "Contact"];
+  const navItems = ["Overview", "Intelligence", "Sports Animal", "IoT Stack", "Analytics", "Patented Technology", "Contact"];
 
   const scrollTo = (id: string) => {
     const el = document.getElementById(id);

@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
+import SportAnimals from "@/components/SportAnimals";
 import IoTBackbone from "@/components/IoTBackbone";
 import HealthIntelligence from "@/components/HealthIntelligence";
 import PatentedTechnology from "@/components/PatentedTechnology";
@@ -13,6 +14,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Features />
+      <SportAnimals />
       <IoTBackbone />
       <HealthIntelligence />
       <PatentedTechnology />
