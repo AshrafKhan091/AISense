@@ -1,7 +1,7 @@
 import { Linkedin, Twitter, Github } from "lucide-react";
 
 const footerLinks = {
-  Product: ["Overview", "Intelligence", "IoT Stack", "Analytics", "Pricing"],
+  Product: ["Overview", "Intelligence", "AI Systems Platform", "Analytics", "Pricing"],
   Company: ["About Us", "Careers", "Press", "Partners", "Blog"],
   Resources: ["Documentation", "API Reference", "Case Studies", "Whitepaper", "Support"],
   Legal: ["Privacy Policy", "Terms of Service", "Cookie Policy", "GDPR"],
