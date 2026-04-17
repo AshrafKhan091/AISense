@@ -4,7 +4,15 @@ import { Menu, X } from "lucide-react";
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const navItems = ["Overview", "Intelligence", "Sports Animal", "IoT Stack", "Analytics", "Patented Technology", "Contact"];
+  const navItems = [
+    "Overview",
+    "Intelligence",
+    "Sports Animal",
+    "IoT Stack",
+    "Analytics",
+    "Patented Technology",
+    "Contact",
+  ];
 
   const scrollTo = (id: string) => {
     const el = document.getElementById(id);
@@ -17,7 +25,11 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center gap-3">
-            <img src="/AISense_Logo_no_bg.png" alt="AISense Technology" className="h-12 w-auto" />
+            <img
+              src="/AISense_Logo_no_bg.png"
+              alt="AISense Technology"
+              className="h-25 w-auto"
+            />
           </div>
 
           <div className="hidden md:flex items-center gap-6">
