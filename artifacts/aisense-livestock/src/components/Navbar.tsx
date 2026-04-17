@@ -26,30 +26,30 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-border shadow-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <div className="flex items-center gap-3 flex-shrink-0">
+          <div className="flex items-center gap-3">
             <img
               src="/AISense_Logo_no_bg.png"
               alt="AISense Technology"
-              className="h-12 w-auto"
+              className="h-25 w-auto"
             />
           </div>
 
-          <div className="hidden md:flex items-center gap-4">
+          <div className="hidden md:flex items-center gap-6">
             {navItems.map((item) => (
               <button
                 key={item}
                 onClick={() => scrollTo(toId(item))}
-                className="text-xs font-medium text-foreground/70 hover:text-[#1a6fb5] transition-colors whitespace-nowrap"
+                className="text-sm font-medium text-foreground/70 hover:text-[#1a6fb5] transition-colors whitespace-nowrap"
               >
                 {item}
               </button>
             ))}
           </div>
 
-          <div className="hidden md:block flex-shrink-0">
+          <div className="hidden md:block">
             <button
               onClick={() => scrollTo("contact")}
-              className="bg-[#f05a28] hover:bg-[#d44e22] text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors shadow-sm whitespace-nowrap"
+              className="bg-[#f05a28] hover:bg-[#d44e22] text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors shadow-sm"
             >
               Request Demo
             </button>

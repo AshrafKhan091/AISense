@@ -1,4 +1,11 @@
-import { Heart, Activity, MapPin, Thermometer, Bell, BarChart2 } from "lucide-react";
+import {
+  Heart,
+  Activity,
+  MapPin,
+  Thermometer,
+  Bell,
+  BarChart2,
+} from "lucide-react";
 
 const features = [
   {
@@ -57,13 +64,16 @@ export default function Features() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 bg-[#1a6fb5]/10 border border-[#1a6fb5]/20 rounded-full px-4 py-1.5 mb-4">
-            <span className="text-[#1a6fb5] text-sm font-semibold">Continuous Digital Vigilance</span>
+            <span className="text-[#1a6fb5] text-sm font-semibold">
+              Continuous Digital Vigilance
+            </span>
           </div>
           <h2 className="text-4xl sm:text-5xl font-extrabold text-foreground mb-4">
             Solving the Gap Between Observation and Care
           </h2>
           <p className="text-lg text-muted-foreground">
-            Bridging manual observation and proactive veterinary care through advanced IoT sensing and artificial intelligence.
+            Bridging manual observation and proactive veterinary care through
+            Medical grade wearable sensors and artificial intelligence.
           </p>
         </div>
 
@@ -75,11 +85,17 @@ export default function Features() {
                 key={feature.title}
                 className="bg-card border border-card-border rounded-2xl p-6 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 group"
               >
-                <div className={`w-12 h-12 ${feature.bgColor} rounded-xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform`}>
+                <div
+                  className={`w-12 h-12 ${feature.bgColor} rounded-xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform`}
+                >
                   <Icon size={22} style={{ color: feature.color }} />
                 </div>
-                <h3 className="text-lg font-bold text-foreground mb-3">{feature.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">{feature.description}</p>
+                <h3 className="text-lg font-bold text-foreground mb-3">
+                  {feature.title}
+                </h3>
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  {feature.description}
+                </p>
               </div>
             );
           })}
